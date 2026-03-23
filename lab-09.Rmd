@@ -133,6 +133,7 @@ compas %>%
   geom_bar() +
   facet_wrap(~ race)
 ```
+
 The Caucasian one is right-skewed (like the overall distribution), while the African-American one is evenly distributed (like a uniform distribution).
 
 ### Exercise #9
@@ -202,6 +203,7 @@ compas %>%
   geom_point() +
   geom_smooth(method = "lm")
 ```
+
 It seems the slope for Caucasian is greater than the slope for African-American, though African-Americans have a higher score with 0 priors. This means the algorithm assigns a higher risk score to African-Americans even when they have no prior convictions.
 
 ### Exercise #13

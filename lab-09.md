@@ -144,9 +144,10 @@ ggplot(compas, aes(x = decile_score)) +
   geom_bar()
 ```
 
-![](lab-09_files/figure-gfm/unnamed-chunk-3-1.png)<!-- --> It is not
-normally distributed and right-skewed! Most people are given a low
-decile_score.
+![](lab-09_files/figure-gfm/unnamed-chunk-3-1.png)<!-- -->
+
+It is not normally distributed and right-skewed! Most people are given a
+low decile_score.
 
 ### Exercise \#4
 
@@ -190,8 +191,9 @@ compas %>%
   geom_point()
 ```
 
-![](lab-09_files/figure-gfm/unnamed-chunk-5-1.png)<!-- --> Wow! That is
-a very positively correlated scatterplot if I’ve seen one!
+![](lab-09_files/figure-gfm/unnamed-chunk-5-1.png)<!-- -->
+
+Wow! That is a very positively correlated scatterplot if I’ve seen one!
 
 ### Exercise \#6
 
@@ -253,9 +255,10 @@ compas %>%
   facet_wrap(~ race)
 ```
 
-![](lab-09_files/figure-gfm/unnamed-chunk-8-1.png)<!-- --> The Caucasian
-one is right-skewed (like the overall distribution), while the
-African-American one is evenly distributed (like a uniform
+![](lab-09_files/figure-gfm/unnamed-chunk-8-1.png)<!-- -->
+
+The Caucasian one is right-skewed (like the overall distribution), while
+the African-American one is evenly distributed (like a uniform
 distribution).
 
 ### Exercise \#9
@@ -354,11 +357,12 @@ compas %>%
 
     ## `geom_smooth()` using formula = 'y ~ x'
 
-![](lab-09_files/figure-gfm/unnamed-chunk-13-1.png)<!-- --> It seems the
-slope for Caucasian is greater than the slope for African-American,
-though African-Americans have a higher score with 0 priors. This means
-the algorithm assigns a higher risk score to African-Americans even when
-they have no prior convictions.
+![](lab-09_files/figure-gfm/unnamed-chunk-13-1.png)<!-- -->
+
+It seems the slope for Caucasian is greater than the slope for
+African-American, though African-Americans have a higher score with 0
+priors. This means the algorithm assigns a higher risk score to
+African-Americans even when they have no prior convictions.
 
 ### Exercise \#13
 
